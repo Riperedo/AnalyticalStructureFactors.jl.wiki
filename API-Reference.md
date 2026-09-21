@@ -114,6 +114,27 @@ Complete reference of all functions exported by `AnalyticalStructureFactors.jl`.
 ### `S_RPA_mixture_SALR(phi_vec, sigma_vec, K1_mat, Z1_mat, K2_mat, Z2_mat, k)`
 - **Description**: $p \times p$ partial structure factor matrix for multicomponent SALR mixture under RPA.
 
+### `S_AO_cc(eta_c, eta_p, q, k; VW=false)`
+- **Description**: Colloid-colloid partial structure factor for the Asakura-Oosawa colloid-polymer mixture.
+
+### `S_AO_cp(eta_c, eta_p, q, k; VW=false)`
+- **Description**: Colloid-polymer cross partial structure factor for the Asakura-Oosawa mixture.
+
+### `S_AO_pp(eta_c, eta_p, q, k; VW=false)`
+- **Description**: Polymer-polymer partial structure factor for the Asakura-Oosawa mixture.
+
+### `S_AO_matrix(eta_c, eta_p, q, k; VW=false)`
+- **Description**: $2 \times 2$ Ashcroft-Langreth partial structure factor matrix $\mathbf{S}(k)$ for Asakura-Oosawa colloid-polymer mixture.
+
+### `S_AO_eff_cc(eta_c, eta_p, q, k; VW=false)`
+- **Description**: Effective one-component colloid structure factor $S_{cc}^{\text{eff}}(k) = 1 / [1 - \rho_c C_{cc}^{\text{eff}}(k)]$.
+
+### `free_volume_fraction_AO(eta_c, q)`
+- **Description**: Free volume fraction $\alpha(\eta_c, q)$ from free-volume theory.
+
+### `spinodal_AO(eta_c, q)`
+- **Description**: Polymer packing fraction $\eta_p$ on the fluid-fluid spinodal line for size ratio $q = R_p / R_c$.
+
 ---
 
 ## 6. Colloidal Electrostatics & DLVO
